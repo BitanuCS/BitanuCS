@@ -30,6 +30,8 @@ I work on **LLMs**, **retrieval-augmented generation** and **agentic workflows**
 
 <br>
 
+<a href="https://github.com/BitanuCS?tab=repositories"><img src="https://raw.githubusercontent.com/BitanuCS/BitanuCS/output/contributions.svg" width="100%" alt="My GitHub contributions over the last year"></a>
+
 <a href="https://bitanucs.github.io/bitanucv/"><img src="assets/journey.svg" width="100%" alt="My route so far: Kolkata 2018, B.Sc. Computer Science at University of Calcutta, OpenCV and YOLOv3. Hyderabad 2021, Test Analyst at Infosys, ETL and Teradata SQL. Santiniketan 2023, M.Sc. Computer Science at Visva-Bharati University, CNNs and steganalysis. New Delhi 2026, M.Tech by Research in Data Science at DTU, LLMs, RAG and agents."></a>
 
 **Built along the way**
